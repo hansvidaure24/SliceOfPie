@@ -1,5 +1,7 @@
 # SliceOfPie
 
+[![CI](https://github.com/hansvidaure24/SliceOfPie/actions/workflows/ci.yml/badge.svg)](https://github.com/hansvidaure24/SliceOfPie/actions/workflows/ci.yml)
+
 > "Every bill-splitting app wanted sign-ups and sent your receipts to a server. I just wanted to scan, split, and share what everyone owes — with your payment info right there. One link, works in the browser."
 
 Split bills without the awkward math. Snap a receipt, assign items, add tip, and share who owes what — all offline, all on-device.
